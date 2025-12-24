@@ -1,0 +1,12 @@
+{
+  "Users": [
+    {
+      "Id": "a6cbf1fd-123d-4ba8-9328-141a596f8c28",
+      "Name": "Default"
+    }
+  ],
+  "Tasks": [],
+  "Settings": {
+    "DefaultSort": 1
+  }
+}

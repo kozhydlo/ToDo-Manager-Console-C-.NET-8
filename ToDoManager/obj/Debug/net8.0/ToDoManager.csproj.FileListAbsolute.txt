@@ -1,0 +1,14 @@
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.GeneratedMSBuildEditorConfig.editorconfig
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.AssemblyInfoInputs.cache
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.AssemblyInfo.cs
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.csproj.CoreCompileInputs.cache
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/bin/Debug/net8.0/ToDoManager
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/bin/Debug/net8.0/ToDoManager.deps.json
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/bin/Debug/net8.0/ToDoManager.runtimeconfig.json
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/bin/Debug/net8.0/ToDoManager.dll
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/bin/Debug/net8.0/ToDoManager.pdb
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.dll
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/refint/ToDoManager.dll
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.pdb
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ToDoManager.genruntimeconfig.cache
+/Users/markkozhydlo/RiderProjects/ToDoManager/ToDoManager/obj/Debug/net8.0/ref/ToDoManager.dll

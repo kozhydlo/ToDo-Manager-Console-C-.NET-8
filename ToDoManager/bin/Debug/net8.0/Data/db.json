@@ -1,0 +1,38 @@
+{
+  "Users": [
+    {
+      "Id": "a6cbf1fd-123d-4ba8-9328-141a596f8c28",
+      "Name": "Default"
+    },
+    {
+      "Id": "e16a7aca-796c-4852-8459-5c183a045fc7",
+      "Name": "Mark"
+    }
+  ],
+  "Tasks": [
+    {
+      "Id": "1561e700-329d-479d-bb48-49704fb0058a",
+      "UserId": "a6cbf1fd-123d-4ba8-9328-141a596f8c28",
+      "Title": "TEST",
+      "Description": "TEST",
+      "CreatedAt": "2025-12-24T23:21:36.974801+02:00",
+      "Deadline": "2025-12-31T00:00:00",
+      "Priority": 1,
+      "Tags": [
+        "Hone"
+      ],
+      "Status": 1,
+      "CompletedAt": null,
+      "Recurrence": 1,
+      "IsDeleted": false,
+      "DeletedAt": null,
+      "IsArchived": false,
+      "ArchivedAt": null,
+      "ShortId": "1561e700",
+      "IsOverdue": false
+    }
+  ],
+  "Settings": {
+    "DefaultSort": 1
+  }
+}
